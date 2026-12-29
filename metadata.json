@@ -1,0 +1,6 @@
+{
+  "name": "Sohan World 3D",
+  "description": "Open-world 3D life simulation game featuring city and Bangladesh village districts, vehicles, smart NPCs, jobs, businesses, missions, dynamic weather, sports, and local saves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
